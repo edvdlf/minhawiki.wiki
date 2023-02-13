@@ -1,4 +1,5 @@
 # Sobre o projeto de automação
+ ✔️ Neste tópico, descreveremos uma visão geral do projeto de automação, tais como: Objetivo, tecnologias, plugins, etc.
 > 👨‍🏫 O projeto de automação dos testes de regressão automatizados do sistema Tax Automation, tem a finalidade de garantir a qualidade do sistema, uma vez que os referidos teste de regressão já fazem parte de um processo de integração continua, e  tambem poderá ser executado a qualquer momento em ambiente de desenvolvimento local, QA etc.
 >  
 >  Para desenvolvimento desta automação de testes, foram utilizados: Cypress com Java Script, e o pugin cucumber.
