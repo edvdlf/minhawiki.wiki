@@ -52,7 +52,7 @@
 
 
 ## Cucumber
-> 👨‍🏫 O plugin quiucâmber interpreta o comportamento dos testes escritos na linguagem Ghêrkin, e gera uma estrutura de codigo composta por metodos que 
+> 👨‍🏫 O plugin quiucâmber interpreta o comportamento dos testes escritos na linguagem Gherkins, e gera uma estrutura de código composta por métodos que 
 > deverão ser implementados conforme o comportamento esperado.
 
 
