@@ -57,7 +57,7 @@
 
 > Proxima etapa:
 >
-> Clique em: [Visão-geral-do-projeto](https://github.com/edvdlf/minhawiki/wiki/Visão-geral-do-projeto) para a próxima etapa do tutorial.
+> Clique em: [Pré-requisitos](https://github.com/edvdlf/minhawiki/wiki/Pré-requisitos) para a próxima etapa do tutorial.
 
 
 
