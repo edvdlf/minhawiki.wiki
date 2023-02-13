@@ -1,1 +1,1 @@
-Welcome to the minhawiki wiki!
+Bem vindo a minhawiki wiki!
