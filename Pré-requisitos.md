@@ -13,5 +13,5 @@
 
 > Pré-requisitos estão prontos! ☑️
 
-Clique [aqui](./_the-app_.md) que eu vou te apresentar a aplicação em teste.
- [Baixando-o-projeto](https://github.com/edvdlf/minhawiki/wiki/Baixando-o-projeto)
+
+Clique em: [Baixando-o-projeto](https://github.com/edvdlf/minhawiki/wiki/Baixando-o-projeto)
