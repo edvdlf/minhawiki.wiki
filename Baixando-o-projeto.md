@@ -7,19 +7,13 @@
 3. Caso voce seja um desenvolvedor que irá dar manutenção no codigo do projeto, Faça um **CLONE** do mesmo, caso esteja baixando apenas para realizar o 
    teste de regressão localmente, então baixe o arquivo zipado.
 
-> 👨‍🏫 É de extrema importância que você trabalhe no seu fork, para que ao final do curso, possa rodar os testes em um _pipeline_ de integração contínua.
+4. No projeto, clique no botão **Code**, escolha uma opção de clone (HTTPS ou SSH) e copie o link de clone do projeto
 
-4. No seu fork do projeto, clique no botão **Code**, escolha uma opção de clone (HTTPS ou SSH) e copie o link de clone do projeto
-
-> 👨‍🏫 Eu dou preferência ao clone via SSH, pois considero mais prático.
->
 > Para detalhes sobre como criar e configurar uma chave SSH no GitHub, leia a [documentação oficial](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh).
 
 5. Em seu terminal de linha de comando (em uma pasta onde você armazene seus projetos de software), execute o comando `git clone [cole-o-link-copiado-aqui]`.
 
-> 👨‍🏫 Para garantir que está clonando o seu fork, verifique a existência do seu usuário no GitHub na URL de clone do projeto. Algo como o seguinte `git@github.com:[seu-usuário-aqui]/cypress-basico-v2.git`
-
-6. Após o clone do projeto, acesse o diretório recém clonado (ex.: `cd cypress-basico-v2/`).
+6. Após o clone do projeto, acesse o diretório recém clonado (ex.: `cd /tr_git/taxone_taxautomation_fasttax`).
 
 > **Obs.:** Dentro do diretório `cypress-basico-v2/`, você terá os sub-diretórios `.git/` (diretório oculto), `lessons/` e `src/`, e os arquivos `.gitignore` (arquivo oculto), `LICENSE`, `package.json` e `README.md`.
 >
