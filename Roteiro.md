@@ -13,14 +13,17 @@
 
     ✔️ Neste tópico, descreveremos a estrutura do projeto.
 * Abrindo o Cypress
-      ✔️ Neste tópico, mostraremos como abrir o Cypress, para execução dos testes.
+
+    ✔️ Neste tópico, mostraremos como abrir o Cypress, para execução dos testes.
 * Adicionando novos Cenários de testes
 
-      ✔️ Neste tópico, mostraremos como
-* Adicionando novos Stepes de Testes.
+    ✔️ Neste tópico, mostraremos como adicionar novos cenários de utilizando os métodos  de testes genéricos já existentes.
+* Adicionando novos Steps de Testes.
 
-     ✔️ Neste tópico, mostraremos como abrir o Cypress, para execução dos testes.
+    ✔️ Neste tópico, mostraremos como adicionar novos steps de testes, para novos cenarios.
 * Executando testes
+
+   ✔️ Neste tópico, mostraremos as formas de execução dos testes no cypress.
 
 
 
