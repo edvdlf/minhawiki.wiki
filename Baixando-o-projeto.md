@@ -12,7 +12,7 @@
 
 > Para detalhes sobre como criar e configurar uma chave SSH no GitHub, leia a [documentação oficial](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh).
 
-5. Em seu terminal de linha de comando (em uma pasta onde você armazene seus projetos de software), execute o comando `git clone [cole-o-link-copiado-aqui]`.
+5. Em seu terminal de linha de comando (em uma pasta onde você armazene seus projetos de software, por exemplo: c:\\tr_git), execute o comando `git clone [cole-o-link-copiado-aqui]`. Deverá ser algo assim: 
 
 6. Após o clone do projeto, acesse o diretório recém clonado (ex.: `cd /tr_git/taxone_taxautomation_fasttax`).
 
