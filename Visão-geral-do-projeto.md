@@ -20,7 +20,15 @@
 
 ## Cypress
 
-## BDD
+## BDD, Gherkins, Cucumber
+
+> O BDD por sua vez utiliza a linguagem Ghêrkin.
+
+O que é Ghêrkin?
+
+Ghêrkin é uma linguagem que foi criada especialmente para descrições de comportamento, ela tem a capacidade de remover detalhes da lógica de programação, e focar no comportamento que uma funcionalidade deve ter.
+
+Desta forma, o plugin quiucâmber interpreta o comportamento dos testes escritos na linguagem Ghêrkin, e gera uma estrutura de codigo composta por metodos que deverão ser implementados conforme o comportamento esperado.
 
 ## Gherkins
 
