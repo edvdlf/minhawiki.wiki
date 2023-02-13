@@ -3,7 +3,9 @@
 
 1. Abra o navegador
 2. Acesse a URL https://github.com/tr/taxone_taxautomation_fasttax/tree/dev
-3. Faça um [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) do projeto
+   Obs: Você precisa ter permissões para acessar este repositório.
+3. Caso voce seja um desenvolvedor que irá dar manutenção no codigo do projeto, Faça um **CLONE** do mesmo, caso esteja baixando apenas para realizar o 
+   teste de regressão localmente, então baixe o arquivo zipado.
 
 > 👨‍🏫 É de extrema importância que você trabalhe no seu fork, para que ao final do curso, possa rodar os testes em um _pipeline_ de integração contínua.
 
