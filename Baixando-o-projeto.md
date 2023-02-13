@@ -1,4 +1,5 @@
 # Baixando o projeto passo a passo.
+ ✔️ Neste tópico, descreveremos o passo a passo para você baixar o projeto, instalar e configurar o cypress, de forma a deixá-lo funcionando corretamente.
 > O projeto de automação encontra-se na pasta CI/Integration, do projeto [taxone_taxautomation_fastax](https://github.com/tr/taxone_taxautomation_fasttax/tree/dev). 
 
 1. Abra o navegador
