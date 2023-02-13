@@ -1,5 +1,5 @@
 ## Roteiro
-> Recomendamos seguir com rigor o roteiro abaixo deste tutorial para um melhor aproveitamento.
+> 👨‍🏫 Recomendamos seguir com rigor o roteiro abaixo deste tutorial para um melhor aproveitamento.
 * Visão Geral do Projeto
     * Neste tópico, descreveremos uma visão geral do projeto de automação, tais como: Objetivo, tecnologias, plugins, etc.
 * Pre-requisitos
