@@ -2,4 +2,4 @@ sasaa
 
 > Proxima etapa:
 >
-> Clique em: [Pré-requisitos](https://github.com/edvdlf/minhawiki/wiki/Pré-requisitos) para a próxima etapa do tutorial.
+> Clique em: [Adicionando-novos-cenários](https://github.com/edvdlf/minhawiki/wiki/Adicionando-novos-cenários) para a próxima etapa do tutorial.
