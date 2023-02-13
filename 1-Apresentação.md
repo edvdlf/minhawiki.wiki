@@ -1,4 +1,3 @@
-# Bem vindo ao tutorial - Manutenção do Projeto de Automação dos testes de regressão do sistema **Tax Automation**.
 
 O projeto de automação dos testes de regressão automatizados do sistema Tax Automation, tem a finalidade de garantir a qualidade do sistema, uma vez que os referidos teste de regressão já fazem parte de um processo de integração continua, e  tambem poderá ser executado a qualquer momento em ambiente de desenvolvimento local, QA etc.
 
