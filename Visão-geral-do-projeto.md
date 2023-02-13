@@ -47,12 +47,12 @@
 > Este formato de palavras reservadas (**given**, **when**, **then**), utilizada nos exemplos acima, é chamda de linguagem Gherkins.
 
 ## Gherkins
-> Gherkins é uma linguagem que foi criada especialmente para descrições de comportamento, ela tem a capacidade de remover detalhes da lógica de
+> 👨‍🏫 Gherkins é uma linguagem que foi criada especialmente para descrições de comportamento, ela tem a capacidade de remover detalhes da lógica de
 > programação, e focar no comportamento que uma funcionalidade deve ter.
 
 
 ## Cucumber
-> O plugin quiucâmber interpreta o comportamento dos testes escritos na linguagem Ghêrkin, e gera uma estrutura de codigo composta por metodos que 
+> 👨‍🏫 O plugin quiucâmber interpreta o comportamento dos testes escritos na linguagem Ghêrkin, e gera uma estrutura de codigo composta por metodos que 
 > deverão ser implementados conforme o comportamento esperado.
 
 
