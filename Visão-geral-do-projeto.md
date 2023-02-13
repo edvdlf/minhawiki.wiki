@@ -55,6 +55,11 @@
 > 👨‍🏫 O plugin quiucâmber interpreta o comportamento dos testes escritos na linguagem Gherkins, e gera uma estrutura de código composta por métodos que 
 > deverão ser implementados conforme o comportamento esperado.
 
+> Proxima etapa:
+>
+> Clique em: [Visão-geral-do-projeto](https://github.com/edvdlf/minhawiki/wiki/Visão-geral-do-projeto) para a próxima etapa do tutorial.
+
+
 
 
 
