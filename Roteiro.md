@@ -25,7 +25,8 @@
 
    ✔️ Neste tópico, mostraremos as formas de execução dos testes no cypress.
 
-> Proxima etapa
+> Proxima etapa:
+>
 Clique em: [Baixando-o-projeto](https://github.com/edvdlf/minhawiki/wiki/Baixando-o-projeto) para a próxima etapa do tutorial.
 
 
