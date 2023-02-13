@@ -27,6 +27,6 @@
 
 > Proxima etapa:
 >
-Clique em: [Baixando-o-projeto](https://github.com/edvdlf/minhawiki/wiki/Baixando-o-projeto) para a próxima etapa do tutorial.
+Clique em: [Visão-geral-do-projeto](https://github.com/edvdlf/minhawiki/wiki/Visão-geral-do-projeto) para a próxima etapa do tutorial.
 
 
