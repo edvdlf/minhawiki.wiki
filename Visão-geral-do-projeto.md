@@ -26,26 +26,35 @@
 ## BDD
 > 👨‍🏫 BDD é técnica de desenvolvimento ágil que visa integrar regras de negócios com linguagem de programação, focando o comportamento do software. Além disso, pode-se dizer também, que BDD é a evolução do TDD. Isto porque, os testes ainda orientam o desenvolvimento, ou seja, primeiro se escreve o teste e depois o código.
 
-> Exemplo:
->
+
 > Vejamos um modelo de testes do BDD em que cada cenário é dividido em 3 blocos: 
+>
+> **Given:** dado um determinado contexto (tem-se determinada reação);
+>
+> **When:** quando ocorrer algo;
+>
+> **Then:** então se espera algo.
 
-Given: dado um determinado contexto (tem-se determinada reação);
-When: quando ocorrer algo;
-Then: então se espera algo.
-Exemplo: dada (given) uma nova promoção, quando (then) ela for lançada oficialmente, então (then) será enviada uma notificação a um determinado grupo.
 
-> O BDD por sua vez utiliza a linguagem Ghêrkin.
+> Exemplo na pratica: 
+>
+> **dada** (given) uma nova promoção
+>
+> **quando** (when) ela for lançada oficialmente
+>
+> **então** (then) será enviada uma notificação a um determinado grupo.
 
-O que é Ghêrkin?
-
-Ghêrkin é uma linguagem que foi criada especialmente para descrições de comportamento, ela tem a capacidade de remover detalhes da lógica de programação, e focar no comportamento que uma funcionalidade deve ter.
-
-Desta forma, o plugin quiucâmber interpreta o comportamento dos testes escritos na linguagem Ghêrkin, e gera uma estrutura de codigo composta por metodos que deverão ser implementados conforme o comportamento esperado.
+> Este formato de palavras reservadas (**given**, **when**, **then**), utilizada nos exemplos acima, é chamda de linguagem Gherkins.
 
 ## Gherkins
+> Gherkins é uma linguagem que foi criada especialmente para descrições de comportamento, ela tem a capacidade de remover detalhes da lógica de
+> programação, e focar no comportamento que uma funcionalidade deve ter.
+
 
 ## Cucumber
+> O plugin quiucâmber interpreta o comportamento dos testes escritos na linguagem Ghêrkin, e gera uma estrutura de codigo composta por metodos que 
+> deverão ser implementados conforme o comportamento esperado.
+
 
 
 
