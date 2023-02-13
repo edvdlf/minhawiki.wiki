@@ -4,6 +4,11 @@ O projeto de automação dos testes de regressão automatizados do sistema Tax A
 Para desenvolvimento desta automação de testes, foram utilizados: Cypress com Java Script, e o pugin cucumber.
 
 ![image](https://user-images.githubusercontent.com/18580710/218479566-df9c1880-ab1d-49ab-a0b8-dde3e7f632a2.png)
+![image](https://user-images.githubusercontent.com/18580710/218479880-2a155a2d-5db7-4234-b77c-53015a60f765.png)
+![image](https://user-images.githubusercontent.com/18580710/218479963-36aaaa3a-e6f8-4051-87d5-a3a0710c3eec.png)
+![image](https://user-images.githubusercontent.com/18580710/218480019-9140367a-cc6b-4fcd-89b4-dd785bb76b73.png)
+![image](https://user-images.githubusercontent.com/18580710/218480076-120baf2a-c877-4497-ad76-f7c6defadbd6.png)
+
 
 
 
